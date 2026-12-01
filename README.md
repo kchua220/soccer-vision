@@ -1,6 +1,6 @@
-# SoccerVission AI
+# SoccerVision: Computer Vision-Based Soccer Analytics
 
-AI-powered football match analysis using computer vision and machine learning for deeper performance insights
+Computer vision-based soccer match analysis using YOLOv8, multi-object tracking, and machine learning for player performance and team analytics.
 
 ----------------------------------------------------------------------------------------------------------- 
 <img src="https://github.com/user-attachments/assets/aebb6b5f-476c-4cc2-a854-2790ce536359" width="47%" height="205px" /> 
